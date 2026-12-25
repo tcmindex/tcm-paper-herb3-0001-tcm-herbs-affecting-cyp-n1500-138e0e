@@ -1,0 +1,304 @@
+{
+  "domain": "Herb",
+  "folder_name": "Herb3_0001_影响CYP_D__非甾体抗炎药_N1500",
+  "dimension": "CYP450酶影响×西药相互作用",
+  "draft_title": "基于系统药理学与DDI知识图谱的【影响CYP2D6—非甾体抗炎药】类1500味中药材分子机制与用药安全横向统计综述",
+  "sample_size_N": 1500,
+  "top_targets": [
+    {
+      "target": "NF-κB",
+      "freq": 860,
+      "pct": 57.3
+    },
+    {
+      "target": "COX-2",
+      "freq": 633,
+      "pct": 42.2
+    },
+    {
+      "target": "TRPV1",
+      "freq": 440,
+      "pct": 29.3
+    },
+    {
+      "target": "NF-κB p65",
+      "freq": 432,
+      "pct": 28.8
+    },
+    {
+      "target": "STAT3",
+      "freq": 316,
+      "pct": 21.1
+    },
+    {
+      "target": "PI3K/Akt",
+      "freq": 295,
+      "pct": 19.7
+    },
+    {
+      "target": "Nrf2",
+      "freq": 280,
+      "pct": 18.7
+    },
+    {
+      "target": "AMPK",
+      "freq": 274,
+      "pct": 18.3
+    },
+    {
+      "target": "Nrf2/ARE",
+      "freq": 247,
+      "pct": 16.5
+    },
+    {
+      "target": "MAPK",
+      "freq": 231,
+      "pct": 15.4
+    },
+    {
+      "target": "NLRP3炎症小体",
+      "freq": 228,
+      "pct": 15.2
+    },
+    {
+      "target": "Nrf2/Keap1",
+      "freq": 221,
+      "pct": 14.7
+    }
+  ],
+  "top_pair_herbs": [
+    {
+      "pair_herb": "黄芪",
+      "freq": 296,
+      "pct": 19.7
+    },
+    {
+      "pair_herb": "甘草",
+      "freq": 235,
+      "pct": 15.7
+    },
+    {
+      "pair_herb": "当归",
+      "freq": 191,
+      "pct": 12.7
+    },
+    {
+      "pair_herb": "白芍",
+      "freq": 157,
+      "pct": 10.5
+    },
+    {
+      "pair_herb": "乳香、没药",
+      "freq": 119,
+      "pct": 7.9
+    },
+    {
+      "pair_herb": "桂枝",
+      "freq": 108,
+      "pct": 7.2
+    },
+    {
+      "pair_herb": "威灵仙",
+      "freq": 107,
+      "pct": 7.1
+    },
+    {
+      "pair_herb": "大黄",
+      "freq": 102,
+      "pct": 6.8
+    },
+    {
+      "pair_herb": "三七",
+      "freq": 80,
+      "pct": 5.3
+    },
+    {
+      "pair_herb": "丹参",
+      "freq": 76,
+      "pct": 5.1
+    },
+    {
+      "pair_herb": "川芎",
+      "freq": 70,
+      "pct": 4.7
+    },
+    {
+      "pair_herb": "当归、川芎",
+      "freq": 68,
+      "pct": 4.5
+    }
+  ],
+  "cyp450_impact_stats": [
+    {
+      "enzyme": "CYP2D6",
+      "freq": 1500,
+      "pct": 100.0
+    },
+    {
+      "enzyme": "CYP3A4",
+      "freq": 1498,
+      "pct": 99.9
+    },
+    {
+      "enzyme": "P-gp",
+      "freq": 1482,
+      "pct": 98.8
+    },
+    {
+      "enzyme": "CYP1A2",
+      "freq": 1475,
+      "pct": 98.3
+    },
+    {
+      "enzyme": "CYP2C9",
+      "freq": 1470,
+      "pct": 98.0
+    }
+  ],
+  "top_ddi_drug_classes": [
+    {
+      "drug_class": "非甾体抗炎药",
+      "freq": 1496,
+      "pct": 99.7
+    },
+    {
+      "drug_class": "降糖药",
+      "freq": 614,
+      "pct": 40.9
+    },
+    {
+      "drug_class": "免疫抑制剂",
+      "freq": 383,
+      "pct": 25.5
+    },
+    {
+      "drug_class": "活菌制剂",
+      "freq": 375,
+      "pct": 25.0
+    },
+    {
+      "drug_class": "强心苷类",
+      "freq": 369,
+      "pct": 24.6
+    },
+    {
+      "drug_class": "降压药",
+      "freq": 327,
+      "pct": 21.8
+    },
+    {
+      "drug_class": "抗凝药",
+      "freq": 302,
+      "pct": 20.1
+    },
+    {
+      "drug_class": "抗凝药与抗血小板药",
+      "freq": 278,
+      "pct": 18.5
+    },
+    {
+      "drug_class": "口服降糖药",
+      "freq": 152,
+      "pct": 10.1
+    },
+    {
+      "drug_class": "抗心律失常药",
+      "freq": 141,
+      "pct": 9.4
+    }
+  ],
+  "top_processed_products": [
+    {
+      "product": "制川乌",
+      "freq": 61,
+      "pct": 4.1
+    },
+    {
+      "product": "酒桑枝",
+      "freq": 31,
+      "pct": 2.1
+    },
+    {
+      "product": "炒乳香",
+      "freq": 30,
+      "pct": 2.0
+    },
+    {
+      "product": "醋乳香",
+      "freq": 30,
+      "pct": 2.0
+    },
+    {
+      "product": "生乳香",
+      "freq": 28,
+      "pct": 1.9
+    },
+    {
+      "product": "蜜桑白皮",
+      "freq": 27,
+      "pct": 1.8
+    },
+    {
+      "product": "炒桑枝",
+      "freq": 24,
+      "pct": 1.6
+    },
+    {
+      "product": "桑白皮（生品）",
+      "freq": 24,
+      "pct": 1.6
+    }
+  ],
+  "top_formulas": [
+    {
+      "formula": "复元活血汤",
+      "freq": 69,
+      "pct": 4.6
+    },
+    {
+      "formula": "独活寄生汤",
+      "freq": 68,
+      "pct": 4.5
+    },
+    {
+      "formula": "乌头汤",
+      "freq": 62,
+      "pct": 4.1
+    },
+    {
+      "formula": "大乌头煎",
+      "freq": 61,
+      "pct": 4.1
+    },
+    {
+      "formula": "仙方活命饮",
+      "freq": 60,
+      "pct": 4.0
+    },
+    {
+      "formula": "独活寄生汤加减",
+      "freq": 57,
+      "pct": 3.8
+    },
+    {
+      "formula": "活络效灵丹",
+      "freq": 45,
+      "pct": 3.0
+    },
+    {
+      "formula": "四物汤",
+      "freq": 42,
+      "pct": 2.8
+    },
+    {
+      "formula": "桃红四物汤",
+      "freq": 42,
+      "pct": 2.8
+    },
+    {
+      "formula": "四逆汤",
+      "freq": 40,
+      "pct": 2.7
+    }
+  ]
+}
