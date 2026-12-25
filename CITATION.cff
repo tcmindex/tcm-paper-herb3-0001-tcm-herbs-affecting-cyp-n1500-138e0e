@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below.
+title: 'Systems Pharmacology and DDI Knowledge Graph-Based Horizontal Statistical Review of 1500 TCM Herbs Affecting CYP2D6—NSAID Interactions: Molecular Mechanisms and Medication Safety'
+authors:
+  - name: TRANSCEND DATA LLC
+version: 1.0.0
+date-released: '2026-12-25'
+type: dataset
+license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: 10.57967/hf/12804
+    description: TCM Index Hub primary DOI (Hugging Face)
+  - type: doi
+    value: 10.34740/KAGGLE/DSV/25032714
+    description: TCM Index Hub primary DOI (Kaggle)
+  - type: doi
+    value: 10.5281/zenodo.25631330
+    description: TCM Index Hub Zenodo archival DOI
+url: https://www.tcmindex.top

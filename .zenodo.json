@@ -1,0 +1,29 @@
+{
+  "title": "Systems Pharmacology and DDI Knowledge Graph-Based Horizontal Statistical Review of 1500 TCM Herbs Affecting CYP2D6—NSAID Interactions: Molecular Mechanisms and Medication Safety",
+  "upload_type": "dataset",
+  "description": "TCM Index structured review topic tcm-paper-herb3-0001-tcm-herbs-affecting-cyp-n1500-138e0e (domain=herb, N=1500). Aggregate-only bibliometric statistics; no patient-level data.",
+  "creators": [
+    {
+      "name": "TRANSCEND DATA LLC"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "traditional-chinese-medicine",
+    "herb",
+    "computational-tcm",
+    "bibliometrics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.57967/hf/12804",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25631330",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    }
+  ]
+}

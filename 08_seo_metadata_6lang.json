@@ -1,0 +1,117 @@
+{
+  "cluster_id": "Herb3_0001_影响CYP_D__非甾体抗炎药_N1500",
+  "domain": "Herb",
+  "sample_size_N": 1500,
+  "supported_languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "fr",
+    "es"
+  ],
+  "locales": {
+    "zh-CN": {
+      "seo_title": "影响CYP2D6非甾体抗炎药类1500味中药材分子机制与配伍规律横向统计综述",
+      "seo_description": "基于系统药理学与DDI知识图谱，对1500味影响CYP2D6的非甾体抗炎药相互作用中药材进行横向统计。NF-κB为最高频靶点（57.3%），COX-2次之（42.2%）；黄芪（19.7%）、甘草（15.7%）为最常见配伍药材；CYP3A4（99.9%）、P-gp（98.8%）同步受影响；降糖药（40.9%）与免疫抑制剂（25.5%）为高风险联用类别，为临床安全用药提供数据支撑。",
+      "seo_keywords": [
+        "CYP2D6中药材相互作用",
+        "非甾体抗炎药DDI知识图谱",
+        "1500味药材系统药理学",
+        "NF-κB COX-2靶点统计",
+        "黄芪甘草配伍规律",
+        "CYP3A4 P-gp酶影响",
+        "中药西药联用安全",
+        "复元活血汤独活寄生汤"
+      ],
+      "paper_title": "基于系统药理学与DDI知识图谱的影响CYP2D6—非甾体抗炎药类1500味中药材分子机制与用药安全横向统计综述",
+      "summary": "本研究整合系统药理学与药物相互作用（DDI）知识图谱，对1500味影响CYP2D6且与非甾体抗炎药存在相互作用的中药材进行多维横向统计。结果显示：NF-κB（57.3%）与COX-2（42.2%）为最高频分子靶点，TRPV1（29.3%）与STAT3（21.1%）次之；黄芪（19.7%）、甘草（15.7%）、当归（12.7%）为最常见配伍药材；CYP2D6（100%）、CYP3A4（99.9%）、P-gp（98.8%）为受影响最广泛的代谢酶/转运体；非甾体抗炎药（99.7%）、降糖药（40.9%）、免疫抑制剂（25.5%）为高风险联用药物类别；复元活血汤（4.6%）与独活寄生汤（4.5%）为代表性高频方剂。本研究为中药-西药联用的分子机制解析与临床安全预警提供系统数据支撑。",
+      "methodology_note": "采用多维正交分组策略，以CYP450酶亚型×西药相互作用类别为双轴，对1500味药材进行靶点频率、配伍频次、DDI风险等级及方剂归属的交叉计量分析；运用频次统计与百分比归一化方法，结合知识图谱拓扑关系量化药材-靶点-药物三元关联强度。"
+    },
+    "zh-TW": {
+      "seo_title": "影響CYP2D6非甾體抗炎藥類1500味中藥材分子機制與配伍規律橫向統計綜述",
+      "seo_description": "基於系統藥理學與DDI知識圖譜，對1500味影響CYP2D6的非甾體抗炎藥相互作用中藥材進行橫向統計。NF-κB為最高頻靶點（57.3%），COX-2次之（42.2%）；黃芪（19.7%）、甘草（15.7%）為最常見配伍藥材；CYP3A4（99.9%）、P-gp（98.8%）同步受影響；降糖藥（40.9%）與免疫抑制劑（25.5%）為高風險聯用類別，為臨床安全用藥提供資料支撐。",
+      "seo_keywords": [
+        "CYP2D6中藥材相互作用",
+        "非甾體抗炎藥DDI知識圖譜",
+        "1500味藥材系統藥理學",
+        "NF-κB COX-2靶點統計",
+        "黃芪甘草配伍規律",
+        "CYP3A4 P-gp酶影響",
+        "中藥西藥聯用安全",
+        "復元活血湯獨活寄生湯"
+      ],
+      "paper_title": "基於系統藥理學與DDI知識圖譜的影響CYP2D6—非甾體抗炎藥類1500味中藥材分子機制與用藥安全橫向統計綜述",
+      "summary": "本研究整合系統藥理學與藥物相互作用（DDI）知識圖譜，對1500味影響CYP2D6且與非甾體抗炎藥存在相互作用的中藥材進行多維橫向統計。結果顯示：NF-κB（57.3%）與COX-2（42.2%）為最高頻分子靶點，TRPV1（29.3%）與STAT3（21.1%）次之；黃芪（19.7%）、甘草（15.7%）、當歸（12.7%）為最常見配伍藥材；CYP2D6（100%）、CYP3A4（99.9%）、P-gp（98.8%）為受影響最廣泛的代謝酶/轉運體；非甾體抗炎藥（99.7%）、降糖藥（40.9%）、免疫抑制劑（25.5%）為高風險聯用藥物類別；復元活血湯（4.6%）與獨活寄生湯（4.5%）為代表性高頻方劑。本研究為中藥-西藥聯用的分子機制解析與臨床安全預警提供系統資料支撐。",
+      "methodology_note": "採用多維正交分組策略，以CYP450酶亞型×西藥相互作用類別為雙軸，對1500味藥材進行靶點頻率、配伍頻次、DDI風險等級及方劑歸屬的交叉計量分析；運用頻次統計與百分比歸一化方法，結合知識圖譜拓撲關係量化藥材-靶點-藥物三元關聯強度。"
+    },
+    "en": {
+      "seo_title": "1500 TCM Herbs Affecting CYP2D6-NSAID: Molecular Mechanisms & DDI Safety",
+      "seo_description": "Systematic review of 1500 TCM herbs affecting CYP2D6 with NSAID interactions. Top targets: NF-κB (57.3%), COX-2 (42.2%). CYP3A4 (99.9%) and P-gp (98.8%) co-affected. Astragalus (19.7%) and Licorice (15.7%) lead pairings. Antidiabetics (40.9%) pose highest DDI risk.",
+      "seo_keywords": [
+        "CYP2D6 TCM herb interactions",
+        "NSAID DDI knowledge graph",
+        "1500 herbs systems pharmacology",
+        "NF-κB COX-2 target frequency",
+        "Astragalus Licorice herb pairing",
+        "CYP3A4 P-gp enzyme inhibition",
+        "TCM Western drug safety",
+        "Fuyuan Huoxue Decoction DDI"
+      ],
+      "paper_title": "Systems Pharmacology and DDI Knowledge Graph-Based Horizontal Statistical Review of 1500 TCM Herbs Affecting CYP2D6—NSAID Interactions: Molecular Mechanisms and Medication Safety",
+      "summary": "This study integrates systems pharmacology and drug-drug interaction (DDI) knowledge graphs to conduct a multidimensional horizontal statistical analysis of 1500 TCM herbs affecting CYP2D6 with NSAID interactions. Results show NF-κB (57.3%) and COX-2 (42.2%) as the most frequent molecular targets, followed by TRPV1 (29.3%) and STAT3 (21.1%). Astragalus membranaceus (19.7%), Glycyrrhiza uralensis (15.7%), and Angelica sinensis (12.7%) are the most common pairing herbs. CYP2D6 (100%), CYP3A4 (99.9%), and P-gp (98.8%) are the most broadly affected metabolic enzymes/transporters. NSAIDs (99.7%), antidiabetics (40.9%), and immunosuppressants (25.5%) represent the highest-risk co-medication classes. Fuyuan Huoxue Decoction (4.6%) and Duhuo Jisheng Decoction (4.5%) are representative high-frequency formulas. This review provides systematic data support for molecular mechanism elucidation and clinical safety warnings of TCM-Western drug combinations.",
+      "methodology_note": "A multidimensional orthogonal grouping strategy was employed with CYP450 subtype × Western drug interaction class as dual axes. Cross-frequency analysis of target frequency, pairing frequency, DDI risk levels, and formula attribution was performed on 1500 herbs using frequency statistics, percentage normalization, and knowledge graph topological quantification of herb-target-drug triple associations."
+    },
+    "ja": {
+      "seo_title": "CYP2D6・NSAIDs相互作用に関与する1500種漢方薬材の分子機構と配合法則の横断統計レビュー",
+      "seo_description": "システム薬理学とDDIナレッジグラフに基づき、CYP2D6に影響しNSAIDsと相互作用する1500種の漢方薬材を横断統計。NF-κB（57.3%）、COX-2（42.2%）が主要標的。CYP3A4（99.9%）、P-gp（98.8%）も同時影響。黄耆（19.7%）、甘草（15.7%）が主要配合薬材。降糖薬（40.9%）が最高リスク併用カテゴリー。",
+      "seo_keywords": [
+        "CYP2D6 漢方薬材 相互作用",
+        "NSAIDs DDI ナレッジグラフ",
+        "1500種 システム薬理学",
+        "NF-κB COX-2 標的頻度",
+        "黄耆 甘草 配合法則",
+        "CYP3A4 P-gp 酵素影響",
+        "漢方西洋薬 併用安全性",
+        "復元活血湯 独活寄生湯"
+      ],
+      "paper_title": "システム薬理学とDDIナレッジグラフに基づくCYP2D6—NSAIDs相互作用に関与する1500種漢方薬材の分子機構と薬剤安全性の横断統計レビュー",
+      "summary": "本研究はシステム薬理学と薬物相互作用（DDI）ナレッジグラフを統合し、CYP2D6に影響を与えNSAIDsと相互作用する1500種の漢方薬材について多次元横断統計分析を実施した。結果、NF-κB（57.3%）とCOX-2（42.2%）が最頻出分子標的であり、TRPV1（29.3%）、STAT3（21.1%）が続いた。黄耆（19.7%）、甘草（15.7%）、当帰（12.7%）が最も一般的な配合薬材である。CYP2D6（100%）、CYP3A4（99.9%）、P-gp（98.8%）が最も広範に影響を受ける代謝酵素/トランスポーターである。NSAIDs（99.7%）、降糖薬（40.9%）、免疫抑制剤（25.5%）が最高リスク併用薬カテゴリーである。復元活血湯（4.6%）と独活寄生湯（4.5%）が代表的な高頻度方剤である。本研究は漢方・西洋薬併用の分子機構解明と臨床安全性警告に体系的データを提供する。",
+      "methodology_note": "CYP450サブタイプ×西洋薬相互作用クラスを二軸とする多次元直交グループ化戦略を採用。1500種薬材について標的頻度、配合頻度、DDIリスク等級、方剤帰属の交差計量分析を実施。頻度統計、割合正規化、ナレッジグラフ位相関係による薬材-標的-薬物三元関連強度の定量化を組み合わせた。"
+    },
+    "fr": {
+      "seo_title": "1500 Plantes Médicinales CYP2D6-AINS : Mécanismes Moléculaires et Sécurité DDI",
+      "seo_description": "Revue systématique de 1500 plantes médicinales chinoises affectant le CYP2D6 avec interactions AINS. Cibles principales : NF-κB (57,3 %), COX-2 (42,2 %). CYP3A4 (99,9 %) et P-gp (98,8 %) co-affectés. Astragale (19,7 %) et Réglisse (15,7 %) en tête des associations. Antidiabétiques (40,9 %) : risque DDI maximal.",
+      "seo_keywords": [
+        "CYP2D6 interactions plantes médicinales",
+        "AINS graphe de connaissances DDI",
+        "1500 plantes pharmacologie systémique",
+        "NF-κB COX-2 fréquence cibles",
+        "Astragale Réglisse associations",
+        "CYP3A4 P-gp inhibition enzymatique",
+        "sécurité médecine chinoise Western",
+        "Décoction Fuyuan Huoxue DDI"
+      ],
+      "paper_title": "Revue statistique horizontale basée sur la pharmacologie systémique et le graphe de connaissances DDI de 1500 plantes médicinales chinoises affectant le CYP2D6—interactions AINS : mécanismes moléculaires et sécurité médicamenteuse",
+      "summary": "Cette étude intègre la pharmacologie systémique et les graphes de connaissances sur les interactions médicamenteuses (DDI) pour réaliser une analyse statistique horizontale multidimensionnelle de 1500 plantes médicinales chinoises affectant le CYP2D6 avec interactions aux AINS. Les résultats montrent que NF-κB (57,3 %) et COX-2 (42,2 %) sont les cibles moléculaires les plus fréquentes, suivies de TRPV1 (29,3 %) et STAT3 (21,1 %). Astragalus membranaceus (19,7 %), Glycyrrhiza uralensis (15,7 %) et Angelica sinensis (12,7 %) sont les plantes d'association les plus courantes. CYP2D6 (100 %), CYP3A4 (99,9 %) et P-gp (98,8 %) sont les enzymes/transporteurs métaboliques les plus largement affectés. Les AINS (99,7 %), les antidiabétiques (40,9 %) et les immunosuppresseurs (25,5 %) représentent les classes de co-médication à plus haut risque. La Décoction de Fuyuan Huoxue (4,6 %) et la Décoction de Duhuo Jisheng (4,5 %) sont les formules représentatives à haute fréquence.",
+      "methodology_note": "Une stratégie de groupement orthogonal multidimensionnel a été employée avec le sous-type CYP450 × la classe d'interaction médicamenteuse comme axes doubles. Une analyse de fréquence croisée de la fréquence des cibles, de la fréquence d'association, des niveaux de risque DDI et de l'attribution des formules a été réalisée sur 1500 plantes, combinant statistiques de fréquence, normalisation en pourcentage et quantification topologique du graphe de connaissances."
+    },
+    "es": {
+      "seo_title": "1500 Hierbas Medicinales CYP2D6-AINE: Mecanismos Moleculares y Seguridad DDI",
+      "seo_description": "Revisión sistemática de 1500 hierbas medicinales chinas que afectan CYP2D6 con interacciones AINE. Dianas principales: NF-κB (57,3 %), COX-2 (42,2 %). CYP3A4 (99,9 %) y P-gp (98,8 %) coafectados. Astrágalo (19,7 %) y Regaliz (15,7 %) lideran asociaciones. Antidiabéticos (40,9 %): mayor riesgo de DDI.",
+      "seo_keywords": [
+        "CYP2D6 interacciones hierbas medicinales",
+        "AINE grafo conocimiento DDI",
+        "1500 hierbas farmacología sistémica",
+        "NF-κB COX-2 frecuencia dianas",
+        "Astrágalo Regaliz asociaciones",
+        "CYP3A4 P-gp inhibición enzimática",
+        "seguridad medicina china occidental",
+        "Decocción Fuyuan Huoxue DDI"
+      ],
+      "paper_title": "Revisión estadística horizontal basada en farmacología sistémica y grafo de conocimiento DDI de 1500 hierbas medicinales chinas que afectan CYP2D6—interacciones con AINE: mecanismos moleculares y seguridad farmacológica",
+      "summary": "Este estudio integra la farmacología sistémica y los grafos de conocimiento de interacciones farmacológicas (DDI) para realizar un análisis estadístico horizontal multidimensional de 1500 hierbas medicinales chinas que afectan el CYP2D6 con interacciones a los AINE. Los resultados muestran que NF-κB (57,3 %) y COX-2 (42,2 %) son las dianas moleculares más frecuentes, seguidas de TRPV1 (29,3 %) y STAT3 (21,1 %). Astragalus membranaceus (19,7 %), Glycyrrhiza uralensis (15,7 %) y Angelica sinensis (12,7 %) son las hierbas de asociación más comunes. CYP2D6 (100 %), CYP3A4 (99,9 %) y P-gp (98,8 %) son las enzimas/transportadores metabólicos más ampliamente afectados. Los AINE (99,7 %), los antidiabéticos (40,9 %) y los inmunosupresores (25,5 %) representan las clases de comedicación de mayor riesgo. La Decocción de Fuyuan Huoxue (4,6 %) y la Decocción de Duhuo Jisheng (4,5 %) son las fórmulas representativas de alta frecuencia.",
+      "methodology_note": "Se empleó una estrategia de agrupación ortogonal multidimensional con el subtipo CYP450 × la clase de interacción farmacológica como ejes dobles. Se realizó un análisis de frecuencia cruzada de la frecuencia de dianas, frecuencia de asociación, niveles de riesgo DDI y atribución de fórmulas sobre 1500 hierbas, combinando estadísticas de frecuencia, normalización porcentual y cuantificación topológica del grafo de conocimiento."
+    }
+  }
+}
